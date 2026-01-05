@@ -1,0 +1,24 @@
+Prompt ID: prompt_queue_discord_1353735964635435100_1353735964635435100_1452764867865084146_realagicorp_prompts_realagi_debug_cli_1452764867865084146_json_prompt_24_29687
+Timestamp: 2026-01-05T18:37:25.751021Z
+Source: discord
+Queue: prompt_queue::discord_1353735964635435100_1353735964635435100_1452764867865084146_realagicorp_prompts_realagi_debug_cli_1452764867865084146_json
+Run: 1/1
+Content:
+Discord channel: prompts_realagi_debug_cli
+Channel ID: 1452764867865084146
+Messages aggregated: 1
+Attachments saved for execution (7): attachments/image-01680.png, attachments/image-07dcd.png, attachments/image-290ec.png, ... | mounted at .prompt_attachments/prompt_queue_discord_1353735964635435100_1353735964635435100_1452764867865084146_realagicorp_prompts_realagi_debug_cli_1452764867865084146_json_prompt_24_29687
+Attachment locations:
+- image-01680.png (67667 bytes) -> .prompt_attachments/prompt_queue_discord_1353735964635435100_1353735964635435100_1452764867865084146_realagicorp_prompts_realagi_debug_cli_1452764867865084146_json_prompt_24_29687/image-01680.png
+- image-07dcd.png (77141 bytes) -> .prompt_attachments/prompt_queue_discord_1353735964635435100_1353735964635435100_1452764867865084146_realagicorp_prompts_realagi_debug_cli_1452764867865084146_json_prompt_24_29687/image-07dcd.png
+- image-290ec.png (108576 bytes) -> .prompt_attachments/prompt_queue_discord_1353735964635435100_1353735964635435100_1452764867865084146_realagicorp_prompts_realagi_debug_cli_1452764867865084146_json_prompt_24_29687/image-290ec.png
+- image-30f9c.png (90572 bytes) -> .prompt_attachments/prompt_queue_discord_1353735964635435100_1353735964635435100_1452764867865084146_realagicorp_prompts_realagi_debug_cli_1452764867865084146_json_prompt_24_29687/image-30f9c.png
+- image-a63f7.png (148096 bytes) -> .prompt_attachments/prompt_queue_discord_1353735964635435100_1353735964635435100_1452764867865084146_realagicorp_prompts_realagi_debug_cli_1452764867865084146_json_prompt_24_29687/image-a63f7.png
+- image-c3732.png (67019 bytes) -> .prompt_attachments/prompt_queue_discord_1353735964635435100_1353735964635435100_1452764867865084146_realagicorp_prompts_realagi_debug_cli_1452764867865084146_json_prompt_24_29687/image-c3732.png
+- image-ea7b1.png (108637 bytes) -> .prompt_attachments/prompt_queue_discord_1353735964635435100_1353735964635435100_1452764867865084146_realagicorp_prompts_realagi_debug_cli_1452764867865084146_json_prompt_24_29687/image-ea7b1.png
+
+Discord channel: prompts_realagi_debug_cli | ID: 1452764867865084146 | Reaction filter: :white_check_mark:
+
+Messages with required reaction:
+[1] (2025-12-22T20:50:31.617+00:00 | realagiadmin_29264 | id=1452765270736113726) test/screenshot github pages website in https://github.com/realagiorganization/realagi-debug-cli
+Attachments: image.png: /out/1353735964635435100/_media/image-a63f7.png ; image.png: /out/1353735964635435100/_media/image-30f9c.png ; image.png: /out/1353735964635435100/_media/image-07dcd.png ; image.png: /out/1353735964635435100/_media/image-ea7b1.png ; image.png: /out/1353735964635435100/_media/image-c3732.png ; image.png: /out/1353735964635435100/_media/image-01680.png ; image.png: /out/1353735964635435100/_media/image-290ec.png
